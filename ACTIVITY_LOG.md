@@ -567,3 +567,18 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 
 
 - **Follow-up commit (Asia/Kolkata):** 27/11/2026, 23:52:31 IST — [`0285af317cfe17cfdb6d40765e57ebf4ac4dae97`](https://github.com/omjoshi-2307/jal-sanchaee-navachar-v2/commit/0285af317cfe17cfdb6d40765e57ebf4ac4dae97) on `feat/backend-foundation-20261127-run10` adds root ignore rules for Node dependencies, backend build output, local env files, and logs, and removes an unused app-module import. This is a setup correction to the same V2 PR #1. Validation: configuration tests remain 5/5 passed; npm dependency installation still timed out, so health tests/build remain pending.
+
+
+## 2026-11-28
+
+### Dev — Align the README with the implemented Stage 2 architecture
+
+- **Time (Asia/Kolkata):** 28/11/2026, 23:31:26–23:32:45 IST (source commit timestamps)
+- **Repository:** [omjoshi-2307/Dev](https://github.com/omjoshi-2307/Dev)
+- **Branch:** `docs/align-readme-stage2-status-20261128`
+- **Final commit:** [`a24a2957e6a62dd6891938a37d1811b8cf01644d`](https://github.com/omjoshi-2307/Dev/commit/a24a2957e6a62dd6891938a37d1811b8cf01644d)
+- **Superseded commits rewritten out of the branch before PR creation:** [`44e55997b1283b6cc2a84bab4dbffc175b15bcbe`](https://github.com/omjoshi-2307/Dev/commit/44e55997b1283b6cc2a84bab4dbffc175b15bcbe), [`7ef4bb4012a2fd629b59c212fe3d6de797ebb068`](https://github.com/omjoshi-2307/Dev/commit/7ef4bb4012a2fd629b59c212fe3d6de797ebb068), and [`ee35519471b5fa78a124688773a694819077cfd7`](https://github.com/omjoshi-2307/Dev/commit/ee35519471b5fa78a124688773a694819077cfd7). The final branch contains one consolidated commit.
+- **Pull request:** [#8 — align README with implemented Stage 2 architecture](https://github.com/omjoshi-2307/Dev/pull/8)
+- **PR opened (Asia/Kolkata):** 28/11/2026, 23:33:03 IST (GitHub `created_at` timestamp)
+- **Change:** Replace the stale Stage 1 status and outdated roadmap with the implemented provider adapters, deterministic privacy-aware routing, internal chat orchestrator, actual test coverage, current repository structure, and explicit limitations (the public chat API, persistence, memory, tools, and voice interfaces remain unimplemented).
+- **Validation:** Cross-checked claims against `backend/app/`, `tests/`, and `docs/architecture.md`; inspected the one-file branch diff. Documentation-only change; application tests and build were not run.
