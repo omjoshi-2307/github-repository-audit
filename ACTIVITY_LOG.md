@@ -589,13 +589,13 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 
 - **Time (Asia/Kolkata):** 28/11/2026, 23:37:29–23:38:25 IST (source commit timestamps)
 - **Repository:** [omjoshi-2307/om-joshi-portfolio--OLD-](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-)
-- **Branch:** \`fix/a11y-persistent-route-live-region-20261128\`
-- **Final commit:** [\`0064942310174fbc7f1ae6b2780c8df1eaf89668\`](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/commit/0064942310174fbc7f1ae6b2780c8df1eaf89668)
-- **Superseded commit rewritten out of the branch before PR creation:** [\`782033ac998a1682756683633e53b4bd901ba0b5\`](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/commit/782033ac998a1682756683633e53b4bd901ba0b5). The final branch contains one consolidated commit.
+- **Branch:** `fix/a11y-persistent-route-live-region-20261128`
+- **Final commit:** [`0064942310174fbc7f1ae6b2780c8df1eaf89668`](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/commit/0064942310174fbc7f1ae6b2780c8df1eaf89668)
+- **Superseded commit rewritten out of the branch before PR creation:** [`782033ac998a1682756683633e53b4bd901ba0b5`](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/commit/782033ac998a1682756683633e53b4bd901ba0b5). The final branch contains one consolidated commit.
 - **Pull request:** [#4 — keep lazy-route loading announcements mounted](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/pull/4)
-- **PR opened (Asia/Kolkata):** 28/11/2026, 23:39:19 IST (GitHub \`created_at\` timestamp)
+- **PR opened (Asia/Kolkata):** 28/11/2026, 23:39:19 IST (GitHub `created_at` timestamp)
 - **Change:** Address the remaining P2 accessibility finding on PR #2. Keep an initially empty polite status region mounted outside route Suspense boundaries, update it when a lazy fallback mounts, clear it when loading completes, and hide the visual spinner from assistive technology. Add a source-level regression test and retain route-specific loading labels.
-- **Validation:** Inspected the two-file diff and verified the persistent status region is outside \`AnimatePresence\` and Suspense. Regression coverage was added but not executed; full Node tests, lint and build were not run because no checkout or installed project dependencies are available.
+- **Validation:** Inspected the two-file diff and verified the persistent status region is outside `AnimatePresence` and Suspense. GitHub Vercel preview checks completed successfully. Regression coverage was added but not executed; the full Node test suite and lint were not run because no checkout or installed project dependencies are available.
 
 
 
@@ -603,8 +603,8 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 
 - **Time (Asia/Kolkata):** 28/11/2026, 23:40:35 IST (source commit timestamp)
 - **Repository:** [omjoshi-2307/JalSanchaeeNavachar](https://github.com/omjoshi-2307/JalSanchaeeNavachar)
-- **Branch:** \`ci/node-checks-20261126\`
-- **Commit:** [\`37e5f8af30c5ca341e629d29f30e9bcd00078ac3\`](https://github.com/omjoshi-2307/JalSanchaeeNavachar/commit/37e5f8af30c5ca341e629d29f30e9bcd00078ac3)
+- **Branch:** `ci/node-checks-20261126`
+- **Commit:** [`37e5f8af30c5ca341e629d29f30e9bcd00078ac3`](https://github.com/omjoshi-2307/JalSanchaeeNavachar/commit/37e5f8af30c5ca341e629d29f30e9bcd00078ac3)
 - **Pull request:** [#5 — Node.js tests, lint and build](https://github.com/omjoshi-2307/JalSanchaeeNavachar/pull/5) (existing PR updated).
-- **Change:** Address the remaining P2 workflow-path finding by triggering both pull-request and main-push quality jobs for root-level JavaScript/TypeScript files and the \`scripts/**\` test directory, in addition to the existing source/configuration paths.
+- **Change:** Address the remaining P2 workflow-path finding by triggering both pull-request and main-push quality jobs for root-level JavaScript/TypeScript files and the `scripts/**` test directory, in addition to the existing source/configuration paths.
 - **Validation:** Inspected the focused workflow diff; both event filters contain the same added paths. GitHub Actions [run 46174415744](https://github.com/omjoshi-2307/JalSanchaeeNavachar/actions/runs/46174415744) completed successfully (quality job). The corresponding P2 review thread was marked resolved after the path filters were corrected.
