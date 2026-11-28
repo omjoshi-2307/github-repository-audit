@@ -582,3 +582,17 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **PR opened (Asia/Kolkata):** 28/11/2026, 23:33:03 IST (GitHub `created_at` timestamp)
 - **Change:** Replace the stale Stage 1 status and outdated roadmap with the implemented provider adapters, deterministic privacy-aware routing, internal chat orchestrator, actual test coverage, current repository structure, and explicit limitations (the public chat API, persistence, memory, tools, and voice interfaces remain unimplemented).
 - **Validation:** Cross-checked claims against `backend/app/`, `tests/`, and `docs/architecture.md`; inspected the one-file branch diff. Documentation-only change; application tests and build were not run.
+
+
+
+### Portfolio OLD — Keep lazy-route loading announcements in a persistent live region
+
+- **Time (Asia/Kolkata):** 28/11/2026, 23:37:29–23:38:25 IST (source commit timestamps)
+- **Repository:** [omjoshi-2307/om-joshi-portfolio--OLD-](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-)
+- **Branch:** \`fix/a11y-persistent-route-live-region-20261128\`
+- **Final commit:** [\`0064942310174fbc7f1ae6b2780c8df1eaf89668\`](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/commit/0064942310174fbc7f1ae6b2780c8df1eaf89668)
+- **Superseded commit rewritten out of the branch before PR creation:** [\`782033ac998a1682756683633e53b4bd901ba0b5\`](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/commit/782033ac998a1682756683633e53b4bd901ba0b5). The final branch contains one consolidated commit.
+- **Pull request:** [#4 — keep lazy-route loading announcements mounted](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/pull/4)
+- **PR opened (Asia/Kolkata):** 28/11/2026, 23:39:19 IST (GitHub \`created_at\` timestamp)
+- **Change:** Address the remaining P2 accessibility finding on PR #2. Keep an initially empty polite status region mounted outside route Suspense boundaries, update it when a lazy fallback mounts, clear it when loading completes, and hide the visual spinner from assistive technology. Add a source-level regression test and retain route-specific loading labels.
+- **Validation:** Inspected the two-file diff and verified the persistent status region is outside \`AnimatePresence\` and Suspense. Regression coverage was added but not executed; full Node tests, lint and build were not run because no checkout or installed project dependencies are available.
