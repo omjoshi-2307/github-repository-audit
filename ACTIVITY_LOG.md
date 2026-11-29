@@ -631,3 +631,12 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Pull request:** [#3 — log daily development activity for 29 Nov](https://github.com/omjoshi-2307/github-repository-audit/pull/3)
 - **Change:** This audit-only PR contains the source commit and PR record for the WALL-E host motor regression task; further daily task records are appended to the same branch/PR.
 - **Validation:** Audit diff inspected; this PR's commits are excluded from recursive activity logging.
+
+### CivicLoop — Add frontend quality checks to CI
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:23:15 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/CivicLoop](https://github.com/omjoshi-2307/CivicLoop)
+- **Branch:** `ci/frontend-quality-20261129-run11`
+- **Commit:** [`1616c6172b657a5d7dc6f88bd31843f7b5fdb83f`](https://github.com/omjoshi-2307/CivicLoop/commit/1616c6172b657a5d7dc6f88bd31843f7b5fdb83f)
+- **Change:** Extend the existing CI workflow to trigger on frontend changes and add a dedicated frontend job running dependency installation, TypeScript type-checking, lint, and production build. Preserve the backend test/type-check job.
+- **Validation:** Diff inspected; frontend commands not run locally. GitHub Actions checks are pending PR creation.
