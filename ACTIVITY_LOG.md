@@ -608,3 +608,15 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Pull request:** [#5 — Node.js tests, lint and build](https://github.com/omjoshi-2307/JalSanchaeeNavachar/pull/5) (existing PR updated).
 - **Change:** Address the remaining P2 workflow-path finding by triggering both pull-request and main-push quality jobs for root-level JavaScript/TypeScript files and the `scripts/**` test directory, in addition to the existing source/configuration paths.
 - **Validation:** Inspected the focused workflow diff; both event filters contain the same added paths. GitHub Actions [run 46174415744](https://github.com/omjoshi-2307/JalSanchaeeNavachar/actions/runs/46174415744) completed successfully (quality job). The corresponding P2 review thread was marked resolved after the path filters were corrected.
+
+## 2026-11-29
+
+### WALL-E — Add motor steering and stop regressions
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:21:57 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot)
+- **Branch:** `test/motor-direction-regression-20261129-run11`
+- **Commit:** [`0b4182c422b1ce6be3e042686c5355bfa74c701e`](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot/commit/0b4182c422b1ce6be3e042686c5355bfa74c701e)
+- **Change:** Instrument the host motor stub to record per-channel commands and extend the regression harness to assert left/right pivot directions, forward-reset commands, and release of all four motors.
+- **Validation:** Not run locally; the repository's host-test workflow will compile and execute the harness when the PR is opened.
+
