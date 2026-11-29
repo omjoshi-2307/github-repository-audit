@@ -619,4 +619,6 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Commit:** [`0b4182c422b1ce6be3e042686c5355bfa74c701e`](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot/commit/0b4182c422b1ce6be3e042686c5355bfa74c701e)
 - **Change:** Instrument the host motor stub to record per-channel commands and extend the regression harness to assert left/right pivot directions, forward-reset commands, and release of all four motors.
 - **Validation:** Not run locally; the repository's host-test workflow will compile and execute the harness when the PR is opened.
+- **Pull request:** [#6 — test(robot): cover motor steering and stop commands](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot/pull/6)
+- **PR opened (Asia/Kolkata):** 29/11/2026, 23:22:30 IST
 
