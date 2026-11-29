@@ -640,3 +640,12 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Commit:** [`1616c6172b657a5d7dc6f88bd31843f7b5fdb83f`](https://github.com/omjoshi-2307/CivicLoop/commit/1616c6172b657a5d7dc6f88bd31843f7b5fdb83f)
 - **Change:** Extend the existing CI workflow to trigger on frontend changes and add a dedicated frontend job running dependency installation, TypeScript type-checking, lint, and production build. Preserve the backend test/type-check job.
 - **Validation:** Diff inspected; frontend commands not run locally. GitHub Actions checks are pending PR creation.
+
+### Jal-Sanchaee-Navachar — Trigger quality CI for Firebase configuration pushes
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:24:20 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/Jal-Sanchaee-Navachar](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar)
+- **Branch:** `ci/push-config-paths-20261129-run11`
+- **Commit:** [`5bad330e2574449f0517afb460c4ad2bc6cf0a00`](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/commit/5bad330e2574449f0517afb460c4ad2bc6cf0a00)
+- **Change:** Add `firebase.json` and `firestore.rules` to the `main` push path filter so the workflow runs for Firebase configuration changes, matching the pull-request filter.
+- **Validation:** Inspected the workflow diff; CI is pending PR creation. No local workflow validation was available.
