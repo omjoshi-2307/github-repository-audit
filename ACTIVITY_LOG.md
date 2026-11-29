@@ -649,3 +649,5 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Commit:** [`5bad330e2574449f0517afb460c4ad2bc6cf0a00`](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/commit/5bad330e2574449f0517afb460c4ad2bc6cf0a00)
 - **Change:** Add `firebase.json` and `firestore.rules` to the `main` push path filter so the workflow runs for Firebase configuration changes, matching the pull-request filter.
 - **Validation:** Inspected the workflow diff; CI is pending PR creation. No local workflow validation was available.
+- **Pull request:** [#27 — ci: trigger checks for Firebase configuration pushes](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/pull/27)
+- **PR opened (Asia/Kolkata):** 29/11/2026, 23:24:35 IST
