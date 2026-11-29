@@ -651,3 +651,12 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Validation:** Inspected the workflow diff; CI is pending PR creation. No local workflow validation was available.
 - **Pull request:** [#27 — ci: trigger checks for Firebase configuration pushes](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/pull/27)
 - **PR opened (Asia/Kolkata):** 29/11/2026, 23:24:35 IST
+
+### Dev — Cover configurable health metadata
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:24:52 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/Dev](https://github.com/omjoshi-2307/Dev)
+- **Branch:** `test/health-config-metadata-20261129-run11`
+- **Commit:** [`28a07ab36085e86960a738fbf6a542778fa1820c`](https://github.com/omjoshi-2307/Dev/commit/28a07ab36085e86960a738fbf6a542778fa1820c)
+- **Change:** Add a health-endpoint regression test that verifies the response reflects configured application name and environment values, not only the defaults.
+- **Validation:** Test added; not run locally because no checkout/runtime is available.
