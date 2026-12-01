@@ -608,3 +608,66 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Pull request:** [#5 — Node.js tests, lint and build](https://github.com/omjoshi-2307/JalSanchaeeNavachar/pull/5) (existing PR updated).
 - **Change:** Address the remaining P2 workflow-path finding by triggering both pull-request and main-push quality jobs for root-level JavaScript/TypeScript files and the `scripts/**` test directory, in addition to the existing source/configuration paths.
 - **Validation:** Inspected the focused workflow diff; both event filters contain the same added paths. GitHub Actions [run 46174415744](https://github.com/omjoshi-2307/JalSanchaeeNavachar/actions/runs/46174415744) completed successfully (quality job). The corresponding P2 review thread was marked resolved after the path filters were corrected.
+
+## 2026-11-29
+
+### WALL-E — Add motor steering and stop regressions
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:21:57 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot)
+- **Branch:** `test/motor-direction-regression-20261129-run11`
+- **Commit:** [`0b4182c422b1ce6be3e042686c5355bfa74c701e`](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot/commit/0b4182c422b1ce6be3e042686c5355bfa74c701e)
+- **Change:** Instrument the host motor stub to record per-channel commands and extend the regression harness to assert left/right pivot directions, forward-reset commands, and release of all four motors.
+- **Validation:** Local run unavailable; GitHub Actions [run 46292026963](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot/actions/runs/46292026963) completed successfully (host compile and regression harness).
+- **Pull request:** [#6 — test(robot): cover motor steering and stop commands](https://github.com/omjoshi-2307/WALL-E-Autonomous-Obstacle-Avoiding-Robot/pull/6)
+- **PR opened (Asia/Kolkata):** 29/11/2026, 23:22:30 IST
+
+
+### Audit log — Daily development activity PR
+
+- **Time (Asia/Kolkata):** 29/11/2026, 23:22:49 IST
+- **Repository:** [omjoshi-2307/github-repository-audit](https://github.com/omjoshi-2307/github-repository-audit)
+- **Branch:** `automation/daily-dev-2026-11-29-run11`
+- **Pull request:** [#3 — log daily development activity for 29 Nov](https://github.com/omjoshi-2307/github-repository-audit/pull/3)
+- **Change:** This audit-only PR contains the source commit and PR record for the WALL-E host motor regression task; further daily task records are appended to the same branch/PR.
+- **Validation:** Audit diff inspected; this PR's commits are excluded from recursive activity logging.
+
+### CivicLoop — Add frontend quality checks to CI
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:23:15 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/CivicLoop](https://github.com/omjoshi-2307/CivicLoop)
+- **Branch:** `ci/frontend-quality-20261129-run11`
+- **Commit:** [`1616c6172b657a5d7dc6f88bd31843f7b5fdb83f`](https://github.com/omjoshi-2307/CivicLoop/commit/1616c6172b657a5d7dc6f88bd31843f7b5fdb83f)
+- **Change:** Extend the existing CI workflow to trigger on frontend changes and add a dedicated frontend job running dependency installation, TypeScript type-checking, lint, and production build. Preserve the backend test/type-check job.
+- **Validation:** Local commands not run; GitHub Actions [run 46292118371](https://github.com/omjoshi-2307/CivicLoop/actions/runs/46292118371) completed successfully (frontend type-check, lint, build, and backend checks).
+
+### Jal-Sanchaee-Navachar — Trigger quality CI for Firebase configuration pushes
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:24:20 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/Jal-Sanchaee-Navachar](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar)
+- **Branch:** `ci/push-config-paths-20261129-run11`
+- **Commit:** [`5bad330e2574449f0517afb460c4ad2bc6cf0a00`](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/commit/5bad330e2574449f0517afb460c4ad2bc6cf0a00)
+- **Change:** Add `firebase.json` and `firestore.rules` to the `main` push path filter so the workflow runs for Firebase configuration changes, matching the pull-request filter.
+- **Validation:** Local workflow validation unavailable; GitHub Actions [run 46292217643](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/actions/runs/46292217643) completed successfully (Node.js CI).
+- **Pull request:** [#27 — ci: trigger checks for Firebase configuration pushes](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/pull/27)
+- **PR opened (Asia/Kolkata):** 29/11/2026, 23:24:35 IST
+
+### Dev — Cover configurable health metadata
+
+- **Time (Asia/Kolkata):** 2026-11-29, 23:24:52 IST (source commit timestamp)
+- **Repository:** [omjoshi-2307/Dev](https://github.com/omjoshi-2307/Dev)
+- **Branch:** `test/health-config-metadata-20261129-run11`
+- **Commit:** [`28a07ab36085e86960a738fbf6a542778fa1820c`](https://github.com/omjoshi-2307/Dev/commit/28a07ab36085e86960a738fbf6a542778fa1820c)
+- **Change:** Add a health-endpoint regression test that verifies the response reflects configured application name and environment values, not only the defaults.
+- **Validation:** Test added, not run locally; GitHub Actions [run 46292266370](https://github.com/omjoshi-2307/Dev/actions/runs/46292266370) completed successfully (Python CI).
+- **Pull request:** [#9 — test(api): verify configurable health metadata](https://github.com/omjoshi-2307/Dev/pull/9)
+- **PR opened (Asia/Kolkata):** 29/11/2026, 23:25:08 IST
+
+### Jal-Sanchaee-Navachar — Discarded no-op attempt (not counted)
+
+- **Time (Asia/Kolkata):** 29/11/2026, 23:23:43 IST
+- **Repository:** [omjoshi-2307/Jal-Sanchaee-Navachar](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar)
+- **Branch:** `ci/push-config-paths-20261129-run11`
+- **Commit:** [`90ea287ebca051ed2d603cd31c979be92e0cc542`](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/commit/90ea287ebca051ed2d603cd31c979be92e0cc542)
+- **Change:** An update attempt accidentally wrote the unchanged workflow file. The commit tree matched its parent exactly and was reset out of the feature branch before the corrected change was committed. It is not part of the PR and is not counted as meaningful work.
+- **Validation:** Parent and commit tree SHAs were compared and found identical; branch ref was safely reset with an expected-SHA lease.
