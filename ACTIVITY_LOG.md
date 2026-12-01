@@ -677,7 +677,7 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 
 ### GitHub Development Autopilot — Special-Gift skipped
 
-- **Time (Asia/Kolkata):** 1/12/2026, 23:56:08 IST (run start)
+- **Time (Asia/Kolkata):** 2026-12-01, 23:56:08 IST (run start)
 - **Selected repository:** [omjoshi-2307/Special-Gift](https://github.com/omjoshi-2307/Special-Gift)
 - **Outcome:** Skipped — no safe, meaningful technical task could be verified without inspecting protected personal content. The repository is not archived; no existing autopilot branch or open PR was found.
 - **Project branch / commit / PR:** None. No project-repository files were changed.
