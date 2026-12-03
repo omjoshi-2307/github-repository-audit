@@ -671,3 +671,35 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Commit:** [`90ea287ebca051ed2d603cd31c979be92e0cc542`](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/commit/90ea287ebca051ed2d603cd31c979be92e0cc542)
 - **Change:** An update attempt accidentally wrote the unchanged workflow file. The commit tree matched its parent exactly and was reset out of the feature branch before the corrected change was committed. It is not part of the PR and is not counted as meaningful work.
 - **Validation:** Parent and commit tree SHAs were compared and found identical; branch ref was safely reset with an expected-SHA lease.
+
+
+## 2026-12-01
+
+### GitHub Development Autopilot — Special-Gift skipped
+
+- **Time (Asia/Kolkata):** 2026-12-01, 23:56:08 IST (run start)
+- **Selected repository:** [omjoshi-2307/Special-Gift](https://github.com/omjoshi-2307/Special-Gift)
+- **Outcome:** Skipped — no safe, meaningful technical task could be verified without inspecting protected personal content. The repository is not archived; no existing autopilot branch or open PR was found.
+- **Project branch / commit / PR:** None. No project-repository files were changed.
+- **Internal approval:** N/A — no development change or PR.
+- **Validation:** Repository metadata, open-PR search, and autopilot-branch search checked. Source and tests intentionally not inspected to honor the personal-content safeguard; no tests or CI run.
+
+
+## 2026-12-03
+
+### Portfolio OLD — Update README portfolio links to the canonical site
+
+- **Time (Asia/Kolkata):** 2026-12-03, 23:26 IST (automation run time)
+- **Repository:** [omjoshi-2307/om-joshi-portfolio--OLD-](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-)
+- **Branch:** `fix/readme-canonical-portfolio-link-20261203`
+- **Commit:** [`3eff2e70ee37ab181b787fe3d9bae4fe687ffc66`](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/commit/3eff2e70ee37ab181b787fe3d9bae4fe687ffc66)
+- **Pull request:** [#5 — docs: update canonical portfolio URL](https://github.com/omjoshi-2307/om-joshi-portfolio--OLD-/pull/5) (draft; internal review: scope approved, merge gate not satisfied)
+- **Change:** Replace the two obsolete portfolio hrefs in README.md with the canonical portfolio URL. README-only maintenance; no application behavior changed.
+- **Validation:** Inspected the precise two-line diff and confirmed no other README content changed. No local tests/build were run. Vercel status was observed as pending; no GitHub Actions workflow run was returned. Required-check completeness is unknown, so PR remains draft and was not merged.
+
+### Run outcome
+
+- **Selected rotation repository:** Portfolio OLD (Day 3 of the six-day sequence).
+- **Development outcome:** One focused documentation PR created; no second project repository was touched.
+- **Audit maintenance:** This dated entry appended to the existing audit PR branch [#4](https://github.com/omjoshi-2307/github-repository-audit/pull/4). Audit-only commit is not counted as project development work.
+- **Merge actions:** None. PR #5 remains draft because observed CI is pending and required-check completeness cannot be confirmed.
