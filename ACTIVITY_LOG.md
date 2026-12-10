@@ -676,7 +676,7 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Repository:** [omjoshi-2307/Dev](https://github.com/omjoshi-2307/Dev)
 - **Branch:** `test/provider-config-whitespace-readiness-20261210`
 - **Commit:** [`c889b7b748cae72e5c5e270fa7f71a2192284bad`](https://github.com/omjoshi-2307/Dev/commit/c889b7b748cae72e5c5e270fa7f71a2192284bad)
-- **Pull request:** Pending creation at audit-entry time.
+- **Pull request:** [#10 — cover whitespace-only provider configuration](https://github.com/omjoshi-2307/Dev/pull/10) (Draft; awaiting CI).
 - **Change:** Add focused regression tests confirming that whitespace-only Ollama model values and whitespace-only OpenAI API key/model values are treated as unconfigured. The existing readiness helpers already strip whitespace; this change protects that behavior without changing routing, privacy, transport, or provider identity logic.
 - **Internal review:** APPROVED for scope and test assertions; not a formal GitHub review.
 - **Validation:** Tests added but not executed locally because no repository checkout/runtime is attached to this automation. GitHub Actions status will be checked after PR creation; no test pass is claimed.
