@@ -147,8 +147,7 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Repository:** [omjoshi-2307/JalSanchaeeNavachar](https://github.com/omjoshi-2307/JalSanchaeeNavachar)
 - **Branch:** `docs/add-local-development-guide`
 - **Commit:** [`e65ec1c1873cfd92171286a739a5a10db057209a`](https://github.com/omjoshi-2307/JalSanchaeeNavachar/commit/e65ec1c1873cfd92171286a739a5a10db057209a)
-- **Pull request:** [#2 — backend startup and irrigation validation](https://github.com/omjoshi-2307/JalSanchaeeNavachar/pull/2) (existing PR updated)
-- **Change:** Add own-property checks to calculator selection maps, reject non-finite area/water calculations, and return a 400 for malformed request targets instead of allowing URL parsing to throw from the request handler. Add regression coverage for inherited keys, numeric overflow, and malformed HTTP request targets.
+- **Pull request:** [#2 — backend startup and irrigation validation](https://github.com/omjoshi-2307/JalSanchaeeNavachar/pull/2) (existing PR updated)- **Change:** Add own-property checks to calculator selection maps, reject non-finite area/water calculations, and return a 400 for malformed request targets instead of allowing URL parsing to throw from the request handler. Add regression coverage for inherited keys, numeric overflow, and malformed HTTP request targets.
 - **Validation:** A local mirrored Node harness passed 15/15 tests after the raw HTTP test was corrected in follow-up commit [e1ccb8c](https://github.com/omjoshi-2307/JalSanchaeeNavachar/commit/e1ccb8c37690f31be9f66561af521b3b61783219). The corrected test file was inspected on the PR branch; full Firebase integration was not run.
 
 
@@ -296,7 +295,6 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 
 
 - **Follow-up commit (Asia/Kolkata):** 24/11/2026, 23:52:00 IST — [`4e766af3bb180edf26cc49ebc54d49d65827728b`](https://github.com/omjoshi-2307/CivicLoop/commit/4e766af3bb180edf26cc49ebc54d49d65827728b) corrected regex and newline escaping in the env-file regression test so it matches the actual script flag and writes a valid temporary `.env` file. Validation rerun after correction: 2/2 isolated Node.js 22.16.0 tests passed against the corrected test source.
-
 
 - **Follow-up commit (Asia/Kolkata):** 24/11/2026, 23:57:04 IST — [`7d43a580ad2f746fdb0b9a854c8d544b4966e1c5`](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/commit/7d43a580ad2f746fdb0b9a854c8d544b4966e1c5) addresses Codex P2 review feedback on PR #5: the browser now sends its IANA time zone, the backend validates it and computes weekly calendar dates in that zone without relying on the server's local time zone, and tests cover Asia/Kolkata versus UTC plus invalid zones. Validation: 9/9 isolated Node.js 22.16.0 irrigation-service tests passed. Full Firebase integration was not run.
 
@@ -447,8 +445,7 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 ### Run 9 validation follow-up — 27 November 2026
 
 - **CivicLoop PR #7:** Updated head `3b036d6abd4dfc78231f2b9dad094c8f7fdd0200`; GitHub Actions `backend` check completed successfully. The Node.js 26 baseline finding was fixed and its outdated review thread was resolved. A fresh Codex review was requested.
-- **Portfolio OLD PR #2:** Updated head `91fb63042b4dd5097629c1ce39c08f50b839b658`; Vercel preview check completed successfully. The P2 live-region and P3 route-copy findings were fixed and both outdated threads were resolved. A fresh Codex review was requested. Frontend build/test execution remains unverified; Vercel's check reports preview feedback only.
-- **Dev PR #7:** Updated head `5ed83115feccbe5b03771c547f6c85cd44676b41`; GitHub Actions `tests` check completed successfully. The workflow installs the README-declared dependencies and runs the documented pytest suite.
+- **Portfolio OLD PR #2:** Updated head `91fb63042b4dd5097629c1ce39c08f50b839b658`; Vercel preview check completed successfully. The P2 live-region and P3 route-copy findings were fixed and both outdated threads were resolved. A fresh Codex review was requested. Frontend build/test execution remains unverified; Vercel's check reports preview feedback only.- **Dev PR #7:** Updated head `5ed83115feccbe5b03771c547f6c85cd44676b41`; GitHub Actions `tests` check completed successfully. The workflow installs the README-declared dependencies and runs the documented pytest suite.
 - **JalSanchaeeNavachar PR #5:** Updated head `2dcdcd743c8899d5f675c63231b094cb07d86753`; GitHub Actions backend tests passed **15/15**, ESLint completed with **174 existing warnings and 0 errors**, but the Vite build failed because `react-router-dom` is imported by `src/main.jsx` and `src/routes/index.jsx` but is absent from both `package.json` and `package-lock.json`. No dependency/lockfile edit was made because a reproducible lockfile could not be generated in this environment. PR remains open with this concrete blocker.
 - **Merge decisions:** No PR merged. Branch-protection/required-review settings could not be independently verified through the available GitHub integration, and CivicLoop's contribution guide explicitly requires project-lead approval before merge.
 
@@ -598,7 +595,6 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Validation:** Inspected the two-file diff and verified the persistent status region is outside `AnimatePresence` and Suspense. GitHub Vercel preview checks completed successfully. Regression coverage was added but not executed; the full Node test suite and lint were not run because no checkout or installed project dependencies are available.
 
 
-
 ### JalSanchaeeNavachar — Trigger quality CI for root source and test changes
 
 - **Time (Asia/Kolkata):** 28/11/2026, 23:40:35 IST (source commit timestamp)
@@ -671,3 +667,30 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Commit:** [`90ea287ebca051ed2d603cd31c979be92e0cc542`](https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar/commit/90ea287ebca051ed2d603cd31c979be92e0cc542)
 - **Change:** An update attempt accidentally wrote the unchanged workflow file. The commit tree matched its parent exactly and was reset out of the feature branch before the corrected change was committed. It is not part of the PR and is not counted as meaningful work.
 - **Validation:** Parent and commit tree SHAs were compared and found identical; branch ref was safely reset with an expected-SHA lease.
+
+## 2026-12-10
+
+### Dev — Cover whitespace-only provider configuration
+
+- **Time (Asia/Kolkata):** 2026-12-10 (scheduled automation run)
+- **Repository:** [omjoshi-2307/Dev](https://github.com/omjoshi-2307/Dev)
+- **Branch:** `test/provider-config-whitespace-readiness-20261210`
+- **Commit:** [`c889b7b748cae72e5c5e270fa7f71a2192284bad`](https://github.com/omjoshi-2307/Dev/commit/c889b7b748cae72e5c5e270fa7f71a2192284bad)
+- **Pull request:** [#10 — cover whitespace-only provider configuration](https://github.com/omjoshi-2307/Dev/pull/10) (Draft; awaiting CI).
+- **Change:** Add focused regression tests confirming that whitespace-only Ollama model values and whitespace-only OpenAI API key/model values are treated as unconfigured. The existing readiness helpers already strip whitespace; this change protects that behavior without changing routing, privacy, transport, or provider identity logic.
+- **Internal review:** APPROVED for scope and test assertions; not a formal GitHub review.
+- **Validation:** Tests added but not executed locally because no repository checkout/runtime is attached to this automation. GitHub Actions status will be checked after PR creation; no test pass is claimed.
+
+
+## 2026-12-11
+
+### CivicLoop — Clarify the original MVP demonstration target
+
+- **Time (Asia/Kolkata):** 2026-12-11 (scheduled automation run)
+- **Repository:** [omjoshi-2307/CivicLoop](https://github.com/omjoshi-2307/CivicLoop)
+- **Branch:** `docs/clarify-past-mvp-target-20261211`
+- **Commits:** [`ac4a3d1e5381f42c83138e8308614e1a8ef77095`](https://github.com/omjoshi-2307/CivicLoop/commit/ac4a3d1e5381f42c83138e8308614e1a8ef77095) and [`131bcacbf31586237b3400fc0a0d59e8e3064af3`](https://github.com/omjoshi-2307/CivicLoop/commit/131bcacbf31586237b3400fc0a0d59e8e3064af3)
+- **Pull request:** [#9 — docs: clarify the original MVP demonstration target](https://github.com/omjoshi-2307/CivicLoop/pull/9) (Draft; awaiting CI/required-check verification).
+- **Change:** Clarify in README and project progress documentation that 24 November 2026 was the original MVP demonstration target and has passed. Explicitly avoid claiming that a demonstration occurred; refresh the progress document's last-updated date. No application behavior, schema, API, authentication/RBAC, or private data changed.
+- **Internal review:** APPROVED for scope and factual wording; not a formal GitHub review.
+- **Validation:** Compared branch with main (2 commits ahead, 0 behind), inspected the complete PR diff, and confirmed the two intended documentation files changed. No local tests/builds run (documentation-only). GitHub Actions workflow runs returned empty. The combined commit status contains CodeRabbit=success, but its PR comment explicitly says the draft was not reviewed; this is not a test result. No CI/test pass is claimed. PR metadata initially returned mergeable false, then a subsequent fetch reported mergeable true; PR remains Draft and is not eligible for automatic merge without verified required checks.
