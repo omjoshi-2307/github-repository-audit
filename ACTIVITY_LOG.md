@@ -680,3 +680,17 @@ Entries use India Standard Time (Asia/Kolkata) and link to the source commit and
 - **Change:** Add focused regression tests confirming that whitespace-only Ollama model values and whitespace-only OpenAI API key/model values are treated as unconfigured. The existing readiness helpers already strip whitespace; this change protects that behavior without changing routing, privacy, transport, or provider identity logic.
 - **Internal review:** APPROVED for scope and test assertions; not a formal GitHub review.
 - **Validation:** Tests added but not executed locally because no repository checkout/runtime is attached to this automation. GitHub Actions status will be checked after PR creation; no test pass is claimed.
+
+
+## 2026-12-11
+
+### CivicLoop — Clarify the original MVP demonstration target
+
+- **Time (Asia/Kolkata):** 2026-12-11 (scheduled automation run)
+- **Repository:** [omjoshi-2307/CivicLoop](https://github.com/omjoshi-2307/CivicLoop)
+- **Branch:** `docs/clarify-past-mvp-target-20261211`
+- **Commits:** [`ac4a3d1e5381f42c83138e8308614e1a8ef77095`](https://github.com/omjoshi-2307/CivicLoop/commit/ac4a3d1e5381f42c83138e8308614e1a8ef77095) and [`131bcacbf31586237b3400fc0a0d59e8e3064af3`](https://github.com/omjoshi-2307/CivicLoop/commit/131bcacbf31586237b3400fc0a0d59e8e3064af3)
+- **Pull request:** [#9 — docs: clarify the original MVP demonstration target](https://github.com/omjoshi-2307/CivicLoop/pull/9) (Draft; awaiting CI/required-check verification).
+- **Change:** Clarify in README and project progress documentation that 24 November 2026 was the original MVP demonstration target and has passed. Explicitly avoid claiming that a demonstration occurred; refresh the progress document's last-updated date. No application behavior, schema, API, authentication/RBAC, or private data changed.
+- **Internal review:** APPROVED for scope and factual wording; not a formal GitHub review.
+- **Validation:** Compared branch with main (2 commits ahead, 0 behind), inspected the complete PR diff, and confirmed the two intended documentation files changed. No local tests/builds run (documentation-only). GitHub Actions workflow runs and commit status entries returned empty; no test pass is claimed. PR metadata initially returned mergeable false, then a subsequent fetch reported mergeable true; PR remains Draft and is not eligible for automatic merge without verified required checks.
